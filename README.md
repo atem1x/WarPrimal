@@ -1,6 +1,6 @@
 # WarPrimal
 
-Командные танковые бои 5 на 5 для ПК. Это ранняя проба: одна машина, одна карта, свободные места занимают боты.
+Командные танковые бои 5 на 5 для ПК. Это ранняя проба: две машины, одна карта, свободные места занимают боты.
 
 **[Скачать лаунчер для Windows](https://github.com/atem1x/WarPrimal/releases/latest/download/WarPrimalLauncher.exe)**
 
@@ -34,7 +34,7 @@
 
 ## English
 
-Team tank battles, 5 on 5, for PC. This is an early test: one vehicle, one map, bots take the free seats.
+Team tank battles, 5 on 5, for PC. This is an early test: two vehicles, one map, bots take the free seats.
 
 1. Download [WarPrimalLauncher.exe](https://github.com/atem1x/WarPrimal/releases/latest/download/WarPrimalLauncher.exe) and open it.
 2. Windows may say it does not know this program: choose "More info", then "Run anyway". The launcher has no paid signature yet.
