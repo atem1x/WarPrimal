@@ -1,6 +1,6 @@
 # WarPrimal
 
-Командные танковые бои 15 на 15 для ПК. Это ранняя проба: две машины, одна карта, свободные места занимают боты.
+Командные танковые бои 15 на 15 для ПК. Это ранняя проба: две машины, одна карта, свободные места занимают боты. Есть и оборона штаба: впятером против десяти волн врагов.
 
 **[Скачать лаунчер для Windows](https://github.com/atem1x/WarPrimal/releases/latest/download/WarPrimalLauncher.exe)**
 
@@ -12,7 +12,7 @@
 
 1. Скачай [WarPrimalLauncher.exe](https://github.com/atem1x/WarPrimal/releases/latest/download/WarPrimalLauncher.exe) и открой его.
 2. Windows может сказать, что не знает эту программу: нажми «Подробнее», потом «Выполнить в любом случае». У лаунчера пока нет платной подписи.
-3. Лаунчер скачает игру, около 340 МБ, и положит ярлык на рабочий стол. Дальше жми «Играть».
+3. Лаунчер скачает игру, около 410 МБ, и положит ярлык на рабочий стол. Дальше жми «Играть».
 
 Новые версии игры и самого лаунчера ставятся сами, когда ты его открываешь.
 
@@ -34,11 +34,11 @@
 
 ## English
 
-Team tank battles, 15 on 15, for PC. This is an early test: two vehicles, one map, bots take the free seats.
+Team tank battles, 15 on 15, for PC. This is an early test: two vehicles, one map, bots take the free seats. There is also a headquarters defence: five of you against ten waves.
 
 1. Download [WarPrimalLauncher.exe](https://github.com/atem1x/WarPrimal/releases/latest/download/WarPrimalLauncher.exe) and open it.
 2. Windows may say it does not know this program: choose "More info", then "Run anyway". The launcher has no paid signature yet.
-3. The launcher downloads the game, about 340 MB, and puts a shortcut on the desktop. Then press "Play".
+3. The launcher downloads the game, about 410 MB, and puts a shortcut on the desktop. Then press "Play".
 
 New versions of the game and of the launcher itself are installed when you open it.
 
